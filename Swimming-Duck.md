@@ -1,11 +1,11 @@
-Duck, duck, duck,
-Swim, swim, swim.
-Where are you off to?
-On your head with a grin!
+Duck, duck, duck,<br />
+Swim, swim, swim.<br />
+Where are you off to?<br />
+On your head with a grin!<br />
  
-Duck, duck, duck,
-Swim, swim, swim.
-Where are you now?
-On your hand, trim!
+Duck, duck, duck,<br />
+Swim, swim, swim.<br />
+Where are you now?<br />
+On your hand, trim!<br />
 
-<img src="/LipingSunGH/Learn-about-Technical-Writing/blob/main/xxx.png" width="300" height="700">
+<img src="/LipingSunGH/Nursery-rhymes-for-Little-Sun/blob/main/swimDuck.png" width="600" height="500">
